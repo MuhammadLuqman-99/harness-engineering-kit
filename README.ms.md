@@ -1,0 +1,61 @@
+# Harness Engineering Kit
+
+[English](README.md) · [Bacaan dan sumber](docs/research.md) · [Kaedah kajian](docs/studies.md) · [Lesen MIT](LICENSE)
+
+Kit ini membolehkan manusia dan ejen AI menggunakan semakan yang sama dalam mana-mana projek Git. Bahasa pengaturcaraan, editor, model dan kaedah ujian ditentukan oleh pemilik projek.
+
+![Lima lapisan untuk mengurangkan kesilapan berulang](docs/layers.svg)
+
+Rajah ini olahan saya daripada pembentangan [Lauren Tan](https://ai.engineer/code/2026/talks/lauren-tan). Prinsip membaiki kerosakan kecil seawal mungkin datang daripada [The Pragmatic Programmer](https://pragprog.com/tips/). Lihat [nota bacaan](docs/research.md) untuk sumber dan batas setiap idea.
+
+## Pemasangan
+
+Sediakan Git dan Python 3.9 atau lebih baharu. Tiada pakej Python tambahan diperlukan. Buka Terminal dalam projek Git yang hendak disediakan. Semak skrip yang dimuat turun sebelum menjalankannya.
+
+```sh
+git clone https://github.com/MuhammadLuqman-99/harness-engineering-kit.git "$HOME/harness-engineering-kit"
+python3 -I "$HOME/harness-engineering-kit/harness.py" init . --agents
+cd "$(git rev-parse --show-toplevel)"
+python3 -I .harness/run.py resume
+```
+
+Arahan pertama hanya perlu sekali pada setiap komputer. Ulang tiga arahan seterusnya dalam projek lain. Pemasang menambah folder `.harness/`. Pilihan `--agents` turut menyediakan `AGENTS.md` dan `CLAUDE.md` jika belum ada. Fail sedia ada dikekalkan. Jika projek sudah ada panduan ejen, tambahkan pautan ke `.harness/README.md` dalam panduan itu.
+
+## Gunakan semakan projek sendiri
+
+Gantikan bahagian dalam kurungan sudut termasuk simbolnya. Gunakan nama ringkas yang unik. Anda boleh mendaftarkan beberapa semakan.
+
+```text
+python3 -I .harness/run.py add <nama> -- <program> <argumen>
+python3 -I .harness/run.py verify
+```
+
+Semak dahulu `.harness/run.py` dan `.harness/checks.json`. Program tersebut berjalan dengan akses pengguna semasa dari akar repo. Jangan masukkan rahsia dalam nama atau argumen. Arahan disimpan sebagai senarai argumen. Jika perlu menukar direktori atau menggunakan paip, daftarkan skrip projek yang sudah disemak.
+
+| Selepas `python3 -I .harness/run.py` | Fungsi |
+|---|---|
+| `resume` | Baca branch, commit, fail yang berubah serta hasil semakan terakhir pada komputer ini. |
+| `guard` | Cari penanda konflik pada kandungan yang dipilih untuk commit. |
+| `guard --all` | Semak keseluruhan indeks Git. |
+| `check -- <arahan>` | Jalankan satu arahan tanpa mendaftarkannya. |
+| `verify` | Semak indeks dan jalankan arahan projek mengikut urutan sehingga ada yang gagal. Jika tiada arahan didaftarkan, kod keluar ialah 2. |
+| `hook install` | Pasang semakan asas sebelum commit untuk semua worktree repo ini. |
+| `hook remove` | Buang hook jika masih sama dengan versi pemasang. |
+
+Hook ini pilihan pengguna. Ia menggunakan salinan tetap semakan konflik dan tidak menjalankan arahan dalam `checks.json`. Hook sedia ada tidak ditindih. Gunakan CI untuk pengesahan berasingan.
+
+## Bila bertukar alat atau komputer
+
+Commit folder `.harness/` dan panduan ejen yang sesuai. Klon projek pada komputer baharu, sediakan kebergantungan projek dan jalankan `resume`. Pasang semula hook jika perlu. Gunakan checkout yang sama untuk menyambung suntingan yang belum dikomit.
+
+Keputusan terakhir hanya disimpan dalam direktori metadata Git bagi worktree tersebut. Rekod mengandungi nama semakan, status, cap jari fail dan kod keluar jika ada. Kandungan chat dan output arahan tidak disimpan oleh kit. Pada komputer baharu, jalankan semula semakan. Jika tujuan kerja hanya disebut dalam chat, nyatakan tujuan itu semasa bertukar alat.
+
+**PASS** hanya meliputi semakan yang dijalankan. **FAIL** menandakan kegagalan atau konfigurasi semakan kosong. **INCOMPLETE** menandakan proses tidak selesai. **CHANGED** menandakan input berubah sewaktu semakan berjalan. **STALE** bermaksud cap jari lama tidak lagi sepadan. Tiada keputusan memberi kebenaran untuk menerbitkan perubahan.
+
+Semakan konflik melangkau fail melebihi 2 MiB, pautan simbolik, submodul dan fail yang mengandungi bait sifar. Cap jari bergantung pada kandungan fail yang kelihatan kepada Git. Ia tidak mengesan semua perubahan persekitaran, perkhidmatan luar atau kebergantungan yang diabaikan Git. [Had teknikal dan cara naik taraf](README.md#boundaries).
+
+## Kajian seterusnya
+
+Sebelum menambah peraturan, cari kegagalan yang boleh diulang, satu keadaan sah yang mesti terus berfungsi dan cara mengukur kesan perubahan. [Kaedah kajian](docs/studies.md) menerangkan cara membandingkan hasil pada tugasan yang sama.
+
+Dibangunkan oleh [Muhammad Luqman](https://github.com/MuhammadLuqman-99).

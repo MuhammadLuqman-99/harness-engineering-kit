@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="630" viewBox="0 0 1080 630" role="img" aria-labelledby="title desc">
+<title id="title">Where should a correction live?</title>
+<desc id="desc">Five layers inspired by Lauren Tan. Prefer design, then static checks, runtime evidence, instructions and human review. Revisit earlier layers when a failure repeats.</desc>
+<rect width="1080" height="630" rx="26" fill="#101d2b"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f3f6f7">
+<text x="48" y="54" fill="#9ef0be" font-family="monospace" letter-spacing="3" font-size="17" font-weight="bold">HARNESS ENGINEERING KIT   /   FIELD NOTES</text>
+<text x="46" y="113" font-size="46" font-weight="bold" letter-spacing="-1">Where should a correction live?</text>
+<g transform="translate(48 151)">
+<rect width="66" height="60" rx="12" fill="#9ef0be"/>
+<text x="33" y="39" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="#101d2b">01</text>
+<text x="91" y="39" font-weight="bold" font-size="26" fill="#9ef0be">Design</text>
+<text x="342" y="39" font-size="25">Can the API rule out the mistake?</text>
+<path d="M0 68H878" stroke="#2a3948"/>
+</g>
+<g transform="translate(48 228)">
+<rect width="66" height="60" rx="12" fill="#a5ded1"/>
+<text x="33" y="39" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="#101d2b">02</text>
+<text x="91" y="39" font-weight="bold" font-size="26" fill="#a5ded1">Static checks</text>
+<text x="342" y="39" font-size="25">Can we catch it before execution?</text>
+<path d="M0 68H878" stroke="#2a3948"/>
+</g>
+<g transform="translate(48 305)">
+<rect width="66" height="60" rx="12" fill="#a1c7ef"/>
+<text x="33" y="39" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="#101d2b">03</text>
+<text x="91" y="39" font-weight="bold" font-size="26" fill="#a1c7ef">Runtime tests</text>
+<text x="342" y="39" font-size="25">Did the intended outcome occur?</text>
+<path d="M0 68H878" stroke="#2a3948"/>
+</g>
+<g transform="translate(48 382)">
+<rect width="66" height="60" rx="12" fill="#c2b6fa"/>
+<text x="33" y="39" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="#101d2b">04</text>
+<text x="91" y="39" font-weight="bold" font-size="26" fill="#c2b6fa">Instructions</text>
+<text x="342" y="39" font-size="25">What local context is missing?</text>
+<path d="M0 68H878" stroke="#2a3948"/>
+</g>
+<g transform="translate(48 459)">
+<rect width="66" height="60" rx="12" fill="#ffc78a"/>
+<text x="33" y="39" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="#101d2b">05</text>
+<text x="91" y="39" font-weight="bold" font-size="26" fill="#ffc78a">Human review</text>
+<text x="342" y="39" font-size="25">Which trade-off needs judgment?</text>
+<path d="M0 68H878" stroke="#2a3948"/>
+</g>
+<path d="M956 489h20q30 0 30-30V210q0-30-30-30h-20m15-15-15 15 15 15" stroke="#9ef0be" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="582" fill="#cfdae1" font-size="21">Repeated failure? Revisit the design. Adapted from Lauren Tan’s trust pyramid.</text>
+</g></svg>

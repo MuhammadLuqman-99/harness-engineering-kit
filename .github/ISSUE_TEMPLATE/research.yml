@@ -1,0 +1,37 @@
+name: Research question
+description: Propose a finding or an experiment in English or Bahasa Melayu.
+title: "[Research] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public issue. Remove private data, credentials, internal paths and chat history.
+        Lihat [kaedah kajian](https://github.com/MuhammadLuqman-99/harness-engineering-kit/blob/main/docs/studies.md) sebelum berkongsi.
+  - type: input
+    id: source
+    attributes:
+      label: Source or public reference / Sumber
+      description: Link a talk, paper or public reproduction. Write “original observation” if appropriate.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What keeps going wrong? / Masalah berulang
+      description: Describe the observable failure, the change you propose and the outcome you predict.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How would you compare the two approaches? / Kaedah perbandingan
+      description: Include the baseline, metric, acceptance threshold and a valid case that should remain possible.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and limitations / Bukti dan had
+      description: If tested, include the public revision, trial counts, failures, costs and side effects. Otherwise state that the question is open.
+    validations:
+      required: true
