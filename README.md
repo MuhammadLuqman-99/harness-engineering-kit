@@ -2,6 +2,8 @@
 
 [**Bahasa Melayu**](README.ms.md) · [Research notes](docs/research.md) · [Field studies](docs/studies.md) · [MIT](LICENSE)
 
+**Looking for research you can apply?** [Browse the studies](research/README.md) or give your assistant the [adaptation guide](AGENTS.md). Start with 15 synthetic handoff cases. The reporting example needs only Python.
+
 Carry the same checks across editors, coding agents and machines. Install one small Python file in an existing Git project. Keep using the build, lint and test commands your project already has.
 
 **Start here** if a correction keeps turning up in code review. Decide where to prevent it, register a check, then see whether it still passes after the next change.

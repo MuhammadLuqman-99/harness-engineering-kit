@@ -2,6 +2,8 @@
 
 [English](README.md) · [Bacaan dan sumber](docs/research.md) · [Kaedah kajian](docs/studies.md) · [Lesen MIT](LICENSE)
 
+**Nak uji dapatan ini dalam cara kerja anda?** [Pilih kajian](research/README.md) atau beri [panduan ini](AGENTS.md) kepada ejen AI anda. Kajian pertama mengandungi 15 kes rekaan. Contoh laporan hanya memerlukan Python.
+
 Kit ini membolehkan manusia dan ejen AI menggunakan semakan yang sama dalam mana-mana projek Git. Bahasa pengaturcaraan, editor, model dan kaedah ujian ditentukan oleh pemilik projek.
 
 ![Lima lapisan untuk mengurangkan kesilapan berulang](docs/layers.svg)

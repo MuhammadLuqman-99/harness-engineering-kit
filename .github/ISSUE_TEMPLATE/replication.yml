@@ -1,0 +1,27 @@
+name: Replication or counterexample
+description: Share a reproduction, alternative explanation or failed transfer.
+title: "[Replication] "
+body:
+  - type: markdown
+    attributes:
+      value: Public discussion. Use synthetic examples only. Do not include private code, prompts, logs or identifying details.
+  - type: input
+    id: study
+    attributes:
+      label: Study ID and revision or commit
+    validations:
+      required: true
+  - type: textarea
+    id: setting
+    attributes:
+      label: What did you map to your own workflow?
+      description: Name the baseline, the change and a valid case that must still work.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened or what would disprove the finding?
+      description: Give counts and denominators, costs if known, a counterexample or a competing explanation. Label untested predictions.
+    validations:
+      required: true

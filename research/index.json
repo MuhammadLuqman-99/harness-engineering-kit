@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "studies": [
+    {
+      "id": "01-evidence-reuse",
+      "revision": 1,
+      "stage": "synthetic",
+      "question": "When can the next worker trust an earlier check?",
+      "requires": ["check identity", "artifact revision", "independent current outcome"],
+      "baseline": "last visible pass",
+      "candidate": "match scope and declared inputs",
+      "measures": ["wrong reuse / failing cases", "reruns / cases"],
+      "limit": "Both examples miss a failure from an undeclared input. Retain existing checks.",
+      "guide": "01-evidence-reuse/README.md",
+      "replay": "01-evidence-reuse/replay.py",
+      "results": "01-evidence-reuse/results.json"
+    },
+    {
+      "id": "02-handoff-context",
+      "revision": 1,
+      "stage": "protocol",
+      "question": "Does showing evidence scope reduce unsupported claims at handoff?",
+      "requires": ["equivalent tasks", "fixed model and budget", "independent grader"],
+      "baseline": "A, current handoff",
+      "candidate": "B, scope and unknowns, compared with C, a general reminder",
+      "measures": ["unsupported claims / failing cases", "accepted tasks / tasks", "cost / accepted task"],
+      "limit": "Unmeasured. A reminder or more compute could explain an effect.",
+      "guide": "02-handoff-context/README.md",
+      "replay": null,
+      "results": null
+    }
+  ]
+}

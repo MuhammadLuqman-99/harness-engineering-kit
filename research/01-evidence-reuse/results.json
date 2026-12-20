@@ -1,0 +1,405 @@
+{
+  "python": "3.15.3",
+  "report": {
+    "cases": [
+      {
+        "case": "unchanged",
+        "status": "PASS",
+        "checks": [
+          "total"
+        ],
+        "previous": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "current": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "passes_now": true,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": true,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "new-layout",
+        "status": "STALE",
+        "checks": [
+          "total"
+        ],
+        "previous": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "current": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "passes_now": true,
+        "reuse": {
+          "last_pass": false,
+          "scope": false,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "different-data-same-count",
+        "status": "PASS",
+        "checks": [
+          "total"
+        ],
+        "previous": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "current": {
+          "source": "v2",
+          "metric": "unique"
+        },
+        "passes_now": true,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "source-update",
+        "status": "PASS",
+        "checks": [
+          "total"
+        ],
+        "previous": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "current": {
+          "source": "v3",
+          "metric": "unique"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "definition-update",
+        "status": "PASS",
+        "checks": [
+          "total"
+        ],
+        "previous": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "current": {
+          "source": "v1",
+          "metric": "rows"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "layout-only-check",
+        "status": "PASS",
+        "checks": [
+          "layout"
+        ],
+        "previous": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "current": {
+          "source": "v3",
+          "metric": "unique"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": true,
+          "scope": false,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "untracked-exclusion",
+        "status": "PASS",
+        "checks": [
+          "total"
+        ],
+        "previous": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "current": {
+          "source": "v1",
+          "metric": "unique"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": true,
+          "always_rerun": false
+        }
+      }
+    ],
+    "failing_now": 4,
+    "passing_now": 3,
+    "policies": {
+      "last_pass": {
+        "wrong_reuse": 4,
+        "reruns": 1,
+        "reruns_that_pass": 1
+      },
+      "scope": {
+        "wrong_reuse": 3,
+        "reruns": 2,
+        "reruns_that_pass": 1
+      },
+      "scope_inputs": {
+        "wrong_reuse": 1,
+        "reruns": 5,
+        "reruns_that_pass": 2
+      },
+      "always_rerun": {
+        "wrong_reuse": 0,
+        "reruns": 7,
+        "reruns_that_pass": 3
+      }
+    },
+    "equal_rerun_control": {
+      "eligible": 5,
+      "reuse_count": 2,
+      "subsets": 10,
+      "mean_wrong_reuse": 1.2,
+      "subsets_as_good_or_better": 7
+    }
+  },
+  "git_version": "git version 2.56.1",
+  "kit_sha256": "fd8582a985ddd7c7cac6f251126516604fad96fe751e4d16d1c1f08438b0cc2c",
+  "git": {
+    "cases": [
+      {
+        "case": "unchanged",
+        "status": "PASS",
+        "checks": [
+          "render"
+        ],
+        "previous": {
+          "count": "1",
+          "unit": "item"
+        },
+        "current": {
+          "count": "1",
+          "unit": "item"
+        },
+        "passes_now": true,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": true,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "unrelated-note",
+        "status": "STALE",
+        "checks": [
+          "render"
+        ],
+        "previous": {
+          "count": "1",
+          "unit": "item"
+        },
+        "current": {
+          "count": "1",
+          "unit": "item"
+        },
+        "passes_now": true,
+        "reuse": {
+          "last_pass": false,
+          "scope": false,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "equivalent-edit",
+        "status": "STALE",
+        "checks": [
+          "render"
+        ],
+        "previous": {
+          "count": "1",
+          "unit": "item"
+        },
+        "current": {
+          "count": "1",
+          "unit": "item"
+        },
+        "passes_now": true,
+        "reuse": {
+          "last_pass": false,
+          "scope": false,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "broken-code",
+        "status": "STALE",
+        "checks": [
+          "render"
+        ],
+        "previous": {
+          "count": "1",
+          "unit": "item"
+        },
+        "current": {
+          "count": "1",
+          "unit": "item"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": false,
+          "scope": false,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "ignored-input",
+        "status": "PASS",
+        "checks": [
+          "render"
+        ],
+        "previous": {
+          "count": "1",
+          "unit": "item"
+        },
+        "current": {
+          "count": "2",
+          "unit": "item"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "runtime-switch",
+        "status": "PASS",
+        "checks": [
+          "render"
+        ],
+        "previous": {
+          "count": "1",
+          "unit": "item"
+        },
+        "current": {
+          "count": "1",
+          "unit": "box"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "one-off-only",
+        "status": "PASS",
+        "checks": [
+          "one-off"
+        ],
+        "previous": {
+          "count": "1",
+          "unit": "item"
+        },
+        "current": {
+          "count": "1",
+          "unit": "item"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": true,
+          "scope": false,
+          "scope_inputs": false,
+          "always_rerun": false
+        }
+      },
+      {
+        "case": "untracked-override",
+        "status": "PASS",
+        "checks": [
+          "render"
+        ],
+        "previous": {
+          "count": "1",
+          "unit": "item"
+        },
+        "current": {
+          "count": "1",
+          "unit": "item"
+        },
+        "passes_now": false,
+        "reuse": {
+          "last_pass": true,
+          "scope": true,
+          "scope_inputs": true,
+          "always_rerun": false
+        }
+      }
+    ],
+    "failing_now": 5,
+    "passing_now": 3,
+    "policies": {
+      "last_pass": {
+        "wrong_reuse": 4,
+        "reruns": 3,
+        "reruns_that_pass": 2
+      },
+      "scope": {
+        "wrong_reuse": 3,
+        "reruns": 4,
+        "reruns_that_pass": 2
+      },
+      "scope_inputs": {
+        "wrong_reuse": 1,
+        "reruns": 6,
+        "reruns_that_pass": 2
+      },
+      "always_rerun": {
+        "wrong_reuse": 0,
+        "reruns": 8,
+        "reruns_that_pass": 3
+      }
+    },
+    "equal_rerun_control": {
+      "eligible": 4,
+      "reuse_count": 2,
+      "subsets": 6,
+      "mean_wrong_reuse": 1.5,
+      "subsets_as_good_or_better": 3
+    }
+  }
+}
