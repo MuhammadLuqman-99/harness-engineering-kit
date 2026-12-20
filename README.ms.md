@@ -4,7 +4,30 @@
 
 Bagaimana ejen seterusnya boleh tahu apa yang sudah disahkan oleh ejen sebelumnya? Kit ini menggabungkan alat semakan Git dengan eksperimen terbuka yang boleh anda ulang dalam projek sendiri.
 
-[![Pengalaman kerja dan kajian terbitan mencetuskan ujian terkawal dengan data rekaan. Komuniti boleh mengulang kajian dan memberi maklum balas.](docs/research-loop.ms.svg)](research/README.md)
+## Struktur kajian
+
+```mermaid
+flowchart TD
+    A["Pengalaman Kerja"] --> C["Prinsip Umum"]
+    B["Kesilapan Ejen Berulang"] --> C
+    D["Kajian Akademik"] --> C
+    C --> E["Harness Engineering Kit"]
+    E --> F["Maklum Balas Komuniti"]
+    E --> G["Ejen AI Lain"]
+    F --> C
+    E --> H["Eksperimen Tempatan"]
+    H --> I["Aliran Kerja Lebih Baik"]
+    H --> J["Semakan Lebih Tepat"]
+
+    classDef source fill:#E8F0FB,stroke:#7094C4,color:#15365E
+    classDef research fill:#D1F5E5,stroke:#36977A,color:#104A3A
+    classDef kit fill:#113047,stroke:#4EACB4,color:#FFFFFF,stroke-width:2px
+    classDef outcome fill:#FFF0D9,stroke:#CE9442,color:#683F0F
+    class A,B,D source
+    class C,H research
+    class E kit
+    class F,G,I,J outcome
+```
 
 ## Terokai kajian
 

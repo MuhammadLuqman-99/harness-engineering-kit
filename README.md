@@ -4,7 +4,30 @@
 
 How can the next agent tell what the last one actually verified? This kit pairs a small Git runner with open experiments you can repeat in your own workflow.
 
-[![Work Experience and published research inform controlled tests with synthetic data. Open studies invite community feedback.](docs/research-loop.svg)](research/README.md)
+## Research structure
+
+```mermaid
+flowchart TD
+    A["Work Experience"] --> C["Generalised Research"]
+    B["Recurring Agent Failures"] --> C
+    D["Academic Research"] --> C
+    C --> E["Harness Engineering Kit"]
+    E --> F["Community Feedback"]
+    E --> G["Other AI Agents"]
+    F --> C
+    E --> H["Independent Local Experiments"]
+    H --> I["Improved Workflows"]
+    H --> J["Better Verification"]
+
+    classDef source fill:#E8F0FB,stroke:#7094C4,color:#15365E
+    classDef research fill:#D1F5E5,stroke:#36977A,color:#104A3A
+    classDef kit fill:#113047,stroke:#4EACB4,color:#FFFFFF,stroke-width:2px
+    classDef outcome fill:#FFF0D9,stroke:#CE9442,color:#683F0F
+    class A,B,D source
+    class C,H research
+    class E kit
+    class F,G,I,J outcome
+```
 
 ## Explore the research
 
