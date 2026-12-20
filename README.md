@@ -1,16 +1,32 @@
 # Harness Engineering Kit
 
-[**Bahasa Melayu**](README.ms.md) · [Research notes](docs/research.md) · [Field studies](docs/studies.md) · [MIT](LICENSE)
+[**Bahasa Melayu**](README.ms.md) · [Install](#install-in-a-project) · [Research](research/README.md) · [For AI agents](AGENTS.md) · [MIT](LICENSE)
 
-**Looking for research you can apply?** [Browse the studies](research/README.md) or give your assistant the [adaptation guide](AGENTS.md). Start with 15 synthetic handoff cases. The reporting example needs only Python.
+How can the next agent tell what the last one actually verified? This kit pairs a small Git runner with open experiments you can repeat in your own workflow.
 
-Carry the same checks across editors, coding agents and machines. Install one small Python file in an existing Git project. Keep using the build, lint and test commands your project already has.
+[![Work Experience and published research inform controlled tests with synthetic data. Open studies invite community feedback.](docs/research-loop.svg)](research/README.md)
 
-**Start here** if a correction keeps turning up in code review. Decide where to prevent it, register a check, then see whether it still passes after the next change.
+## Explore the research
+
+Work experience and published research suggest questions. I recreate each failure with synthetic data so you can test the idea without access to the original workplace or its tools.
+
+| Study | Evidence | Explore |
+| --- | --- | --- |
+| **01** · [Can a previous check be trusted?](research/01-evidence-reuse/README.md) | 15 synthetic cases. One hidden input caused a miss in each workflow. | [Replay](research/01-evidence-reuse/replay.py) · [Results](research/01-evidence-reuse/results.json) |
+| **02** · [Does showing check scope help the next agent?](research/02-handoff-context/README.md) | Proposed comparison of three handoff formats. No model results yet. | [Protocol](research/02-handoff-context/README.md#prepare-a-comparison) |
+
+**Try it with your AI assistant.** Share the [agent guide](AGENTS.md) and [JSON catalogue](research/index.json), then ask it to map one study to your existing checks. The reporting example needs only Python.
+
+[Report a replication or counterexample](https://github.com/MuhammadLuqman-99/harness-engineering-kit/issues/new?template=replication.yml) · [Propose a question](https://github.com/MuhammadLuqman-99/harness-engineering-kit/issues/new?template=research.yml) · [Read the sources](docs/research.md)
+
+<details>
+<summary>Where should a recurring correction live?</summary>
 
 ![Five ways to handle a repeated error, from API design to human review](docs/layers.svg)
 
 The diagram is my interpretation of [Lauren Tan’s trust pyramid](https://ai.engineer/code/2026/talks/lauren-tan). [The Pragmatic Programmer](https://pragprog.com/tips/) supplies the motivation to repair small defects early. [The reading guide](docs/research.md) separates the sources from the decisions in this kit.
+
+</details>
 
 ## Install in a project
 

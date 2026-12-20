@@ -1,14 +1,32 @@
 # Harness Engineering Kit
 
-[English](README.md) · [Bacaan dan sumber](docs/research.md) · [Kaedah kajian](docs/studies.md) · [Lesen MIT](LICENSE)
+[**English**](README.md) · [Pemasangan](#pemasangan) · [Kajian](research/README.md) · [Panduan ejen AI](AGENTS.md) · [Lesen MIT](LICENSE)
 
-**Nak uji dapatan ini dalam cara kerja anda?** [Pilih kajian](research/README.md) atau beri [panduan ini](AGENTS.md) kepada ejen AI anda. Kajian pertama mengandungi 15 kes rekaan. Contoh laporan hanya memerlukan Python.
+Bagaimana ejen seterusnya boleh tahu apa yang sudah disahkan oleh ejen sebelumnya? Kit ini menggabungkan alat semakan Git dengan eksperimen terbuka yang boleh anda ulang dalam projek sendiri.
 
-Kit ini membolehkan manusia dan ejen AI menggunakan semakan yang sama dalam mana-mana projek Git. Bahasa pengaturcaraan, editor, model dan kaedah ujian ditentukan oleh pemilik projek.
+[![Pengalaman kerja dan kajian terbitan mencetuskan ujian terkawal dengan data rekaan. Komuniti boleh mengulang kajian dan memberi maklum balas.](docs/research-loop.ms.svg)](research/README.md)
+
+## Terokai kajian
+
+Saya ambil persoalan daripada pengalaman kerja dan bahan bacaan, kemudian bina semula situasi yang gagal dengan data rekaan. Anda boleh menguji idea yang sama tanpa akses kepada tempat kerja atau sistem asal.
+
+| Kajian | Bukti | Bahan |
+| --- | --- | --- |
+| **01** · [Bolehkah keputusan semakan lama dipercayai?](research/01-evidence-reuse/README.md) | 15 kes rekaan. Dalam setiap aliran kerja, satu kegagalan terlepas kerana input yang tidak direkodkan. | [Kod](research/01-evidence-reuse/replay.py) · [Keputusan](research/01-evidence-reuse/results.json) |
+| **02** · [Adakah maklumat skop semakan membantu ejen seterusnya?](research/02-handoff-context/README.md) | Cadangan perbandingan tiga format serahan tugas. Belum ada keputusan model. | [Protokol](research/02-handoff-context/README.md#prepare-a-comparison) |
+
+**Cuba bersama ejen AI anda.** Berikan [panduan ejen](AGENTS.md) dan [katalog JSON](research/index.json), kemudian minta ejen menyesuaikan satu kajian dengan semakan sedia ada. Contoh laporan hanya memerlukan Python.
+
+[Kongsi hasil atau contoh yang menyangkal dapatan](https://github.com/MuhammadLuqman-99/harness-engineering-kit/issues/new?template=replication.yml) · [Cadangkan soalan](https://github.com/MuhammadLuqman-99/harness-engineering-kit/issues/new?template=research.yml) · [Baca sumber](docs/research.md)
+
+<details>
+<summary>Di mana kita patut membetulkan kesilapan berulang?</summary>
 
 ![Lima lapisan untuk mengurangkan kesilapan berulang](docs/layers.svg)
 
 Rajah ini olahan saya daripada pembentangan [Lauren Tan](https://ai.engineer/code/2026/talks/lauren-tan). Prinsip membaiki kerosakan kecil seawal mungkin datang daripada [The Pragmatic Programmer](https://pragprog.com/tips/). Lihat [nota bacaan](docs/research.md) untuk sumber dan batas setiap idea.
+
+</details>
 
 ## Pemasangan
 
