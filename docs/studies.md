@@ -2,6 +2,8 @@
 
 [Reading map](research.md) · [Submit a research question](https://github.com/MuhammadLuqman-99/harness-engineering-kit/issues/new?template=research.yml)
 
+[Browse experiments and counterexamples](../research/README.md) · [Study catalogue for agents](../research/index.json)
+
 The project separates **working behavior**, **evidence about effectiveness** and **open questions**. Automated tests can establish that the runner preserves a file. Measuring whether it saves developer time requires a separate comparison.
 
 ## Current evidence
